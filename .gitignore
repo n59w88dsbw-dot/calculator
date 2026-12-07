@@ -1,0 +1,10 @@
+*.o
+*.obj
+*.d
+*.exe
+/calculator
+/a.out
+/build/
+.DS_Store
+Thumbs.db
+.env
